@@ -7,8 +7,6 @@ The hardware is an ESP32 running stock [WLED](https://kno.wled.ge/). Everything
 interesting is on the PC: a **director** owns the one socket to the strip, and any
 number of **modes** stream frames to it or hand it an effect to play by itself.
 
-[IMAGE: the strip under the monitor, warm ember at idle]
-
 ## Why it is built this way
 
 > The strip is 70 cm of diffuser facing your eyes at 50–60 cm. It is not a display.
@@ -99,7 +97,7 @@ Windows, Python 3.10+. The pure-Python `director`, `desk`, `attract`, `rainbow`,
 `beat` and `index` need **no packages at all**.
 
 ```powershell
-git clone https://github.com/<you>/room-strip
+git clone https://github.com/omidziveh/room-strip
 cd room-strip
 python -m venv venv
 venv\Scripts\activate
