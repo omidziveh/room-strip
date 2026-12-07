@@ -1,0 +1,6 @@
+# Music mode (dance.py) and the volume shower (volume.py).
+# WASAPI loopback capture needs soundcard; pycaw/comtypes read the volume endpoint.
+-r requirements.txt
+soundcard>=0.4
+pycaw>=20240210
+comtypes>=1.2

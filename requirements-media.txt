@@ -1,0 +1,4 @@
+# Album-art palette watcher (palette.py) - reads the Windows media session.
+-r requirements.txt
+pillow>=10.0
+winsdk>=1.0.0b10

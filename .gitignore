@@ -1,0 +1,28 @@
+# Logs and runtime state - every one of these is regenerated
+logs/
+*.log
+engine/current_mode.txt
+engine/blackwater_restore.txt
+engine/*_best.txt
+engine/*.log
+
+# Personal/local settings that a clone should start fresh
+engine/calib.json
+engine/blackwater_score.json
+engine/palette.json
+engine/movie_watch.json
+engine/blackwater_hud.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,8 @@
+name: room_strip_body
+version: "1.0.0"
+description: "Publishes the agent's turn state (working / waiting / error) to room-strip's engine state file, so the LED strip under the monitor can act as the agent's body while Hermes is fullscreen."
+author: Hermes Agent
+provides_hooks:
+  - pre_llm_call
+  - post_tool_call
+  - on_session_end

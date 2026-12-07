@@ -1,0 +1,5 @@
+# Core: everything the director and the pure-Python modes need.
+# Faces, games and effects (director, desk, attract, rainbow, beat, index,
+# control, movie_watch) run on the standard library alone - no packages at all.
+numpy>=1.24          # game.py, dino.py, screen.py, dance.py
+mss>=8.0             # screen.py - monitor grab
